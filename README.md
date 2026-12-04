@@ -1,6 +1,4 @@
-## Hi there 👋
-
-Working on building my profile in Machine Learning and AI.
+Currently working on my new project idea which would help people in real world. Building real-world solutions.
 <!--
 **edaUsha/edaUsha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
