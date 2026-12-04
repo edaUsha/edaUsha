@@ -1,4 +1,9 @@
-Currently working on my new project idea which would help people in real world. Building real-world solutions.
+<img width="3840" height="2160" alt="image_3" src="https://github.com/user-attachments/assets/1ff94ab1-0586-4a19-a356-dca4b17b788e" />
+
+
+Currently working on my new project idea which would help people in real world. Building real-world solutions.✨✨
+
+[Portfolio](https://portfolio-usha.vercel.app/)
 <!--
 **edaUsha/edaUsha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
