@@ -1,4 +1,4 @@
-<img width="3840" height="2160" alt="image_3" src="https://github.com/user-attachments/assets/1ff94ab1-0586-4a19-a356-dca4b17b788e" />
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/a1862bad-113e-47a4-999d-32628bdb9929" />
 
 
 Currently working on my new project idea which would help people in real world. Building real-world solutions.✨✨
